@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="ผลการจัดอันดับ THE Impact Rankings ของมหาวิทยาลัยราชภัฏร้อยเอ็ด ปี 2566–2569">
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}</style>
+<title>RERU Impact Rankings 2566–2569</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Sarabun:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: navy-purple band header with gold rule, KPI strip, then a two-column grid of range charts; one printable page */
+:root{
+  --navy-900:#1a1450; --navy-700:#2a2278; --navy-600:#382380; --navy-400:#6b5cc4; --navy-100:#ebe9f7;
+  --gold-600:#c9a227; --gold-500:#e0b400; --gold-100:#fbf2d8;
+  --ink:#1c1733; --muted:#615c78; --bg:#f7f6fb; --card:#ffffff; --border:#e3e0f1; --grid:#ecebf4;
+  --mark:#382380; --mark-soft:rgba(56,35,128,.22); --peer:#c9c5dc;
+  --head-fg:#ffffff; --head-sub:#cfc9f0;
+  --display:'Mitr','Sarabun',system-ui,sans-serif;
+  --body:'Sarabun',system-ui,sans-serif;
+  --num:'IBM Plex Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --ink:#ecebf7; --muted:#a9a4c6; --bg:#110e26; --card:#1b1740; --border:#2e2960; --grid:#262152;
+  --mark:#a597ff; --mark-soft:rgba(165,151,255,.28); --peer:#4a4478; --navy-100:#262152; --gold-100:#3a3112;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --ink:#ecebf7; --muted:#a9a4c6; --bg:#110e26; --card:#1b1740; --border:#2e2960; --grid:#262152;
+  --mark:#a597ff; --mark-soft:rgba(165,151,255,.28); --peer:#4a4478; --navy-100:#262152; --gold-100:#3a3112;
+  color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.band{background:linear-gradient(135deg,var(--navy-900),var(--navy-600));color:var(--head-fg);border-bottom:4px solid var(--gold-500);
+  margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 26px);padding-bottom:26px}
+.eyebrow{font-family:var(--display);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-500);margin:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(22px,3.4vw,32px);line-height:1.25;margin:6px 0 4px;text-wrap:balance}
+.sub{color:var(--head-sub);margin:0;font-size:14.5px}
+main{display:grid;gap:18px;padding-block:20px 28px}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.kpi{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.kpi .lab{font-size:12.5px;color:var(--muted);font-weight:600}
+.kpi .val{font-family:var(--num);font-weight:600;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi .val small{font-size:13px;color:var(--muted);font-weight:500}
+.kpi .note{font-size:12.5px;color:var(--muted)}
+.kpi .delta{font-size:12.5px;font-weight:600}
+.up{color:#1f8a54}.down{color:#c0392b}.flat{color:var(--muted)}
+.kpi.hl{border-color:var(--gold-600);box-shadow:inset 0 3px 0 var(--gold-500)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+section.panel{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 18px 14px;min-width:0}
+h2{font-family:var(--display);font-weight:500;font-size:17px;margin:0 0 2px;color:var(--ink);text-wrap:balance}
+.lede{margin:0 0 10px;color:var(--muted);font-size:13.5px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--body);fill:var(--muted);font-size:11px}
+svg .num{font-family:var(--num);font-weight:600;fill:var(--ink)}
+svg .yr{fill:var(--ink);font-weight:600;font-size:12px}
+.peers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.peer h3,.sdg h3{font-family:var(--display);font-weight:500;font-size:13.5px;margin:0;color:var(--ink)}
+.sdgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 14px}
+.sdg{min-width:0}
+.sdg h3 span{color:var(--muted);font-family:var(--body);font-weight:500;font-size:12px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+ul.take{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14px}
+ul.take b{color:var(--ink)}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 9px;margin-right:6px;vertical-align:1px}
+.tag.s{background:var(--navy-100);color:var(--mark)}
+.tag.w{background:var(--gold-100);color:#8a6a10}
+:root[data-theme="dark"] .tag.w{color:var(--gold-500)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .tag.w{color:var(--gold-500)} }
+footer{color:var(--muted);font-size:12.5px;padding-bottom:28px}
+footer a{color:var(--mark)}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:first-child{grid-column:1/-1}.grid2{grid-template-columns:1fr}}
+@media (max-width:560px){.peers,.sdgs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <p class="eyebrow">THE Impact Rankings · SDG</p>
+  <h1>มหาวิทยาลัยราชภัฏร้อยเอ็ด: ผลการจัดอันดับย้อนหลัง 4 ปี (2566–2569)</h1>
+  <p class="sub">ภาพรวมและรายเป้าหมาย SDG เทียบระดับโลก ประเทศไทย กลุ่มราชภัฏทั้งประเทศ และราชภัฏภาคตะวันออกเฉียงเหนือ</p>
+</div></header>
+
+<div class="wrap"><main>
+
+<div class="kpis" aria-label="ตัวเลขสำคัญปี 2569">
+  <div class="kpi hl"><span class="lab">อันดับโลก ภาพรวม 2569</span><span class="val">801–1000</span><span class="note">จาก 1,603 สถาบัน</span><span class="delta up">▲ ดีขึ้นจาก 1001–1500 (2568)</span></div>
+  <div class="kpi"><span class="lab">ในประเทศไทย</span><span class="val">36–46<small> / 69</small></span><span class="delta down">▼ จาก 20–23 / 65 (2566)</span></div>
+  <div class="kpi"><span class="lab">ในราชภัฏทั้งประเทศ</span><span class="val">9–13<small> / 27</small></span><span class="delta down">▼ จาก 2–4 / 32 (2566)</span></div>
+  <div class="kpi"><span class="lab">ในราชภัฏอีสาน</span><span class="val">2–4<small> / 7</small></span><span class="delta down">▼ จากที่ 1 (2566)</span></div>
+  <div class="kpi"><span class="lab">SDG ที่ดีที่สุด 2569</span><span class="val">SDG 15</span><span class="note">301–400 ของโลก</span><span class="delta flat">SDG 4 ลดเป็น 401–600</span></div>
+</div>
+
+<div class="grid2">
+  <section class="panel">
+    <h2>อันดับภาพรวมกลับมาดีขึ้นในปี 2569 แต่ยังต่ำกว่าปี 2566</h2>
+    <p class="lede">ตำแหน่งในโลกคิดเป็นร้อยละของสถาบันที่มีอันดับ (ค่าน้อยคือดี) แถบคือช่วงอันดับที่ THE ประกาศ จุดคือค่ากลาง</p>
+    <div id="overall"></div>
+  </section>
+  <section class="panel">
+    <h2>ตำแหน่งในกลุ่มเทียบลดลงทุกกลุ่มเมื่อเทียบกับปี 2566</h2>
+    <p class="lede">ลำดับที่ภายในกลุ่ม (1 = อันดับสูงสุด) แสดงเป็นช่วง เพราะสถาบันที่อยู่ช่วงอันดับเดียวกันลำดับก่อนหลังไม่ได้</p>
+    <div class="peers">
+      <div class="peer"><h3>ประเทศไทย</h3><div id="p-th"></div></div>
+      <div class="peer"><h3>ราชภัฏทั้งประเทศ</h3><div id="p-rj"></div></div>
+      <div class="peer"><h3>ราชภัฏอีสาน</h3><div id="p-ne"></div></div>
+    </div>
+  </section>
+</div>
+
+<section class="panel">
+  <h2>SDG 4 ซึ่งเคยเป็นจุดแข็งหลัก ลดจากอันดับ 59 ของโลก (2566) เป็นช่วง 401–600 (2569)</h2>
+  <p class="lede">อันดับโลกรายเป้าหมายที่มหาวิทยาลัยส่งข้อมูล คิดเป็นร้อยละของสถาบันในตารางนั้น (ค่าน้อยคือดี) · <span style="color:var(--gold-600);font-weight:700">ขอบทอง</span> = เป้าหมายที่ใช้คิดคะแนนภาพรวมปีนั้น</p>
+  <div class="sdgs" id="sdgs"></div>
+</section>
+
+<div class="grid2">
+  <section class="panel">
+    <h2>ราชภัฏขยับขึ้นช่วงบนมากขึ้นในปี 2569 ขณะที่ มรภ.ร้อยเอ็ดอยู่ช่วง 801–1000</h2>
+    <p class="lede">จำนวนมหาวิทยาลัยราชภัฏที่มีอันดับภาพรวม แยกตามช่วงอันดับโลก · <span style="color:var(--gold-600);font-weight:700">กรอบทอง</span> = ช่วงที่ มรภ.ร้อยเอ็ดอยู่</p>
+    <div id="dist"></div>
+    <div class="legend" id="dist-legend"></div>
+  </section>
+  <section class="panel">
+    <h2>ข้อสังเกตสำคัญ</h2>
+    <ul class="take">
+      <li><span class="tag s">จุดแข็ง</span><b>SDG 15</b> คงที่ช่วง 301–400 ใน 3 จาก 4 ปี และเป็นเป้าหมายที่ดีที่สุดในปี 2569</li>
+      <li><span class="tag w">เฝ้าระวัง</span><b>SDG 4</b> คะแนนลดจาก 76.2 เหลือช่วง 52.4–59.9 และในกลุ่มราชภัฏลดจากที่ 1 เป็นที่ 9–11</li>
+      <li><span class="tag w">เฝ้าระวัง</span><b>SDG 17</b> ซึ่งใช้คิดภาพรวมทุกปี อยู่ช่วง 801–1500 มา 3 ปี ราชภัฏที่อันดับดีกว่ามักอยู่ช่วง 201–600</li>
+      <li><span class="tag s">โอกาส</span>มหาวิทยาลัยส่งข้อมูล 5–6 เป้าหมาย ขณะที่ มรภ.นครราชสีมาส่ง 12 และขยับจาก 1001–1500 เป็น 401–600 ในปีเดียว</li>
+      <li><span class="tag s">โอกาส</span>คู่เทียบเชิงปฏิบัติ: มรภ.นครราชสีมา (อีสาน) และ มรภ.รำไพพรรณี (ราชภัฏอันดับ 1 ปี 2568–2569 ส่งครบ 17 เป้าหมาย)</li>
+    </ul>
+  </section>
+</div>
+
+</main>
+<footer>ที่มา: <a href="https://www.timeshighereducation.com/impactrankings" target="_blank" rel="noopener">THE Impact Rankings / Sustainability Impact Ratings 2023–2026</a> ตารางภาพรวมและรายเป้าหมาย SDG ดึงข้อมูลเมื่อ 8 ธ.ค. 2569 · ปี 2566 THE รวมอันดับเกิน 1000 เป็นช่วงเดียว (1001+) · กลุ่มราชภัฏนับเฉพาะสถาบันที่ชื่อมีคำว่า Rajabhat</footer>
+</div>
+
+<script>
+const YEARS=[2566,2567,2568,2569];
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e;}
+
+/* RERU overall: [rankLow, rankHigh, total, band, score] */
+const OVERALL={2566:[601,800,1591,'601–800','59.7–66.7'],2567:[1001,1500,1963,'1001–1500','45.0–58.7'],2568:[1001,1500,2318,'1001–1500','49.8–60.8'],2569:[801,1000,1603,'801–1000','53.7–60.6']};
+/* peer positions: [low, high, n] */
+const PEERS={
+  th:{2566:[20,23,65],2567:[29,63,77],2568:[33,60,83],2569:[36,46,69]},
+  rj:{2566:[2,4,32],2567:[7,25,35],2568:[7,23,37],2569:[9,13,27]},
+  ne:{2566:[1,1,8],2567:[1,5,8],2568:[1,5,10],2569:[2,4,7]}};
+/* SDG: year -> [rankLow, rankHigh, total, label, usedInOverall] */
+const SDG=[
+  {k:'SDG 1',t:'ขจัดความยากจน',d:{2566:[401,600,876,'401–600',1],2567:[601,800,1093,'601–800',1],2568:[601,800,1267,'601–800',1],2569:[401,600,931,'401–600',0]}},
+  {k:'SDG 3',t:'สุขภาพและความเป็นอยู่ที่ดี',d:{2566:[601,800,1218,'601–800',1],2567:[1001,1498,1498,'1001+',0],2568:[1001,1500,1788,'1001–1500',0],2569:[801,1000,1254,'801–1000',0]}},
+  {k:'SDG 4',t:'การศึกษาที่มีคุณภาพ',d:{2566:[59,59,1304,'59',1],2567:[101,200,1681,'101–200',1],2568:[101,200,1975,'101–200',1],2569:[401,600,1335,'401–600',1]}},
+  {k:'SDG 5',t:'ความเท่าเทียมทางเพศ',d:{2569:[401,600,1095,'401–600',1]}},
+  {k:'SDG 15',t:'ระบบนิเวศบนบก',d:{2566:[301,400,586,'301–400',0],2567:[401,600,741,'401–600',1],2568:[301,400,854,'301–400',1],2569:[301,400,658,'301–400',1]}},
+  {k:'SDG 17',t:'หุ้นส่วนเพื่อการพัฒนา',d:{2566:[601,800,1625,'601–800',1],2567:[1001,1500,2031,'1001–1500',1],2568:[1001,1500,2389,'1001–1500',1],2569:[801,1000,1610,'801–1000',1]}}];
+/* Rajabhat overall distribution, bands merged above 1000 */
+const BANDS=['≤400','401–600','601–800','801–1000','1001+'];
+const DIST={2566:[0,1,3,3,25],2567:[0,0,1,5,29],2568:[0,1,2,3,31],2569:[1,3,4,5,14]};
+const RERU_BAND={2566:2,2567:4,2568:4,2569:3};
+
+/* generic vertical range chart: y from yMin (top, best) to yMax (bottom) */
+function rangeChart(host,{w,h,yMax,ticks,fmt,rows,labelFn,showTicks=true,padL=40,top=22}){
+  const svg=el('svg',{viewBox:`0 0 ${w} ${h}`,role:'img'},host);
+  const bottom=h-24, x0=padL, x1=w-10, band=(x1-x0)/YEARS.length;
+  const y=v=>top+(v/yMax)*(bottom-top);
+  if(showTicks) ticks.forEach(t=>{el('line',{x1:x0,x2:x1,y1:y(t),y2:y(t),stroke:'var(--grid)','stroke-width':1},svg);el('text',{x:x0-6,y:y(t)+4,'text-anchor':'end'},svg,fmt(t));});
+  YEARS.forEach((yr,i)=>{
+    const cx=x0+band*i+band/2;
+    el('text',{x:cx,y:h-6,'text-anchor':'middle',class:'yr'},svg,yr);
+    const r=rows[yr];
+    if(!r){el('text',{x:cx,y:(top+bottom)/2,'text-anchor':'middle'},svg,'ไม่ส่ง');return;}
+    const [a,b]=r, ya=y(a), yb=y(b), mid=(ya+yb)/2, bw=Math.min(16,band*.34);
+    const g=el('g',{},svg);
+    el('title',{},g,labelFn(yr,r,true));
+    const hb=Math.max(yb-ya,3);
+    el('rect',{x:cx-bw/2,y:ya-(hb===3?1.5:0),width:bw,height:hb,rx:3,fill:'var(--mark-soft)',stroke:r.used?'var(--gold-600)':'none','stroke-width':r.used?2:0},g);
+    el('circle',{cx,cy:mid,r:4.2,fill:'var(--mark)'},g);
+    el('text',{x:cx,y:ya-6,'text-anchor':'middle',class:'num'},g,labelFn(yr,r,false));
+  });
+  return svg;
+}
+
+/* overall percentile */
+(function(){
+  const rows={};YEARS.forEach(y=>{const [a,b,n,band,sc]=OVERALL[y];rows[y]=[a/n*100,b/n*100];rows[y].band=band;rows[y].n=n;rows[y].sc=sc;});
+  rangeChart(document.getElementById('overall'),{w:560,h:270,yMax:100,ticks:[0,25,50,75,100],fmt:t=>t+'%',rows,top:24,
+    labelFn:(y,r,long)=>long?`${y}: อันดับ ${r.band} จาก ${r.n.toLocaleString('en-US')} สถาบัน (ร้อยละ ${r[0].toFixed(1)}–${r[1].toFixed(1)}) คะแนน ${r.sc}`:r.band});
+})();
+
+/* peers */
+[['p-th','th',90],['p-rj','rj',40],['p-ne','ne',10]].forEach(([id,key,ymax])=>{
+  const rows={};YEARS.forEach(y=>{const [a,b,n]=PEERS[key][y];rows[y]=[a,b];rows[y].n=n;});
+  const ticks=key==='ne'?[1,5,10]:key==='rj'?[1,10,20,30,40]:[1,30,60,90];
+  rangeChart(document.getElementById(id),{w:165,h:215,yMax:ymax,ticks,fmt:t=>t,rows,padL:24,top:22,
+    labelFn:(y,r,long)=>long?`${y}: ลำดับที่ ${r[0]===r[1]?r[0]:r[0]+'–'+r[1]} จาก ${r.n}`:(r[0]===r[1]?r[0]:r[0]+'–'+r[1])});
+});
+
+/* SDG small multiples, shared 0–100% scale */
+(function(){
+  const host=document.getElementById('sdgs');
+  SDG.forEach(s=>{
+    const box=document.createElement('div');box.className='sdg';
+    const h3=document.createElement('h3');h3.innerHTML=`${s.k} <span>${s.t}</span>`;box.appendChild(h3);host.appendChild(box);
+    const rows={};
+    for(const y in s.d){const [a,b,n,lab,used]=s.d[y];const r=[a/n*100,b/n*100];r.lab=lab;r.n=n;r.used=!!used;rows[y]=r;}
+    rangeChart(box,{w:300,h:190,yMax:100,ticks:[0,50,100],fmt:t=>t+'%',rows,padL:34,top:22,
+      labelFn:(y,r,long)=>long?`${s.k} ${y}: อันดับ ${r.lab} จาก ${r.n.toLocaleString('en-US')}${r.used?' (ใช้คิดภาพรวม)':''}`:r.lab});
+  });
+})();
+
+/* Rajabhat distribution: horizontal stacked bars, one hue in steps */
+(function(){
+  const host=document.getElementById('dist'), w=520, rowH=34, top=8, x0=46, x1=w-34;
+  const h=top+YEARS.length*rowH+6;
+  const svg=el('svg',{viewBox:`0 0 ${w} ${h}`,role:'img','aria-label':'จำนวนราชภัฏตามช่วงอันดับ'},host);
+  const maxN=Math.max(...YEARS.map(y=>DIST[y].reduce((s,v)=>s+v,0)));
+  const sx=v=>v/maxN*(x1-x0);
+  const op=[1,.78,.58,.4,.2];
+  YEARS.forEach((y,i)=>{
+    const yy=top+i*rowH; let x=x0; const tot=DIST[y].reduce((s,v)=>s+v,0);
+    el('text',{x:x0-8,y:yy+19,'text-anchor':'end',class:'yr'},svg,y);
+    DIST[y].forEach((v,j)=>{
+      if(!v)return; const bw=sx(v);
+      const g=el('g',{},svg);
+      el('title',{},g,`${y}: ช่วง ${BANDS[j]} จำนวน ${v} แห่ง`);
+      const isR=RERU_BAND[y]===j;
+      el('rect',{x,y:yy+4,width:Math.max(bw-1.5,1),height:22,fill:'var(--mark)','fill-opacity':op[j],stroke:isR?'var(--gold-500)':'none','stroke-width':isR?2.5:0,rx:2},g);
+      if(bw>16) el('text',{x:x+bw/2,y:yy+19,'text-anchor':'middle',class:'num',style:`fill:${j<2?'#fff':'var(--ink)'};font-size:11px`},g,v);
+      x+=bw;
+    });
+    el('text',{x:x+6,y:yy+19,class:'num'},svg,tot);
+  });
+  const lg=document.getElementById('dist-legend');
+  BANDS.forEach((b,j)=>{const s=document.createElement('span');s.innerHTML=`<i style="background:var(--mark);opacity:${op[j]}"></i>${b}`;lg.appendChild(s);});
+})();
+</script>
+
+</body>
+</html>
